@@ -1,0 +1,8 @@
+{
+  "name": "my-first-plugin",
+  "description": "公式手順で作った最初のPlugin（日本語業務対応）",
+  "version": "1.0.0",
+  "author": {
+    "name": "ryousuke"
+  }
+}
